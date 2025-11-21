@@ -1,0 +1,17 @@
+{% extends "tree_menu/base.html" %}
+
+{% block title %}{{ title }} - Tree Menu Demo{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ title }}</h1>
+    
+    <div class="info-box">
+        <p><strong>Текущий URL:</strong> <code>{{ request.path }}</code></p>
+    </div>
+    {% if description %}
+    <h2>Описание:</h2>
+    <p>{{ description }}</p>
+    {% endif %}
+</div>
+{% endblock %}

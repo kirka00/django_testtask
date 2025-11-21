@@ -1,0 +1,13 @@
+{% extends "tree_menu/base.html" %}
+
+{% block title %}Главная -  Меню{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Добро пожаловать в проект с демнострацией меню!</h1>
+    <div class="info-box">
+        <p><strong>Текущий URL:</strong> <code>{{ request.path }}</code></p>
+    </div>
+    <h2><— навигация по сайту</h2>
+</div>
+{% endblock %}
